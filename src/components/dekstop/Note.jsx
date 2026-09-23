@@ -14,7 +14,7 @@ const Note = () => {
         position: "absolute",
         zIndex: 1000,
         left: 250,
-        top: 80,
+        top: 75,
       }}
     >
       <div
