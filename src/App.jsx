@@ -21,6 +21,7 @@ import Aurora from "./components/background/Aurora";
 import Note from "./components/dekstop/Note";
 import VisualStudioCode from "./components/dekstop/visualStudio/VisualStudioCode";
 import OffCode from "./components/dekstop/offCode/OffCode";
+import Literasi from "./components/dekstop/Literasi";
 
 function App() {
   return (
@@ -74,6 +75,7 @@ function App() {
       <TextAndPhoto />
       <Cpns />
       <Village />
+      <Literasi />
       <Music />
       <Calendar />
       <Note />
