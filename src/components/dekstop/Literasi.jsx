@@ -217,32 +217,6 @@ const Literasi = () => {
           </ul>
         </div>
       )}
-
-      {/* Android/hp */}
-      <div
-        style={{
-          position: "absolute",
-          zIndex: 1000,
-          left: positionAndroid.x + "px",
-          top: positionAndroid.y + "px",
-        }}
-        className="w-20 "
-      >
-        <div className="flex md:hidden flex-col items-center cursor-move select-none w-full  ">
-          <a href="https://literasiindonesia.netlify.app/" target="_blank">
-            <div className="rounded-full w-full overflow-hidden p-1 flex items-center justify-center">
-              <img
-                src="/images/dekstop/li-logo.png"
-                alt="cpns.com"
-                draggable={false}
-                className="w-17 mx-auto"
-              />
-            </div>
-
-            <p className="font-semibold text-white text-center">Literasi</p>
-          </a>
-        </div>
-      </div>
     </div>
   );
 };
