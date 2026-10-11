@@ -22,6 +22,7 @@ import Note from "./components/dekstop/Note";
 import VisualStudioCode from "./components/dekstop/visualStudio/VisualStudioCode";
 import OffCode from "./components/dekstop/offCode/OffCode";
 import Literasi from "./components/dekstop/Literasi";
+import Game from "./components/dekstop/game/Game";
 
 function App() {
   return (
@@ -81,6 +82,7 @@ function App() {
       <Note />
       <VisualStudioCode />
       <OffCode />
+      <Game />
     </main>
   );
 }

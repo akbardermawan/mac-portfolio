@@ -55,6 +55,7 @@ const WINDOW_CONFIG = {
   music: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
   visualstudio: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
   offcode: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
+  game: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
 };
 
 const navLinks = [

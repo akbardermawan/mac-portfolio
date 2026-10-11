@@ -178,7 +178,7 @@ const OffCode = () => {
             width: isFullscreen ? "100vw" : "50rem",
             height: isFullscreen ? "100vh" : "42rem",
           }}
-          onMouseDown={() => dispatch(focusWindow("visualstudio"))}
+          onMouseDown={() => dispatch(focusWindow("offcode"))}
           className={clsx(
             isFullscreen ? "" : "rounded-xl",
             "relative hidden md:flex md:flex-col bg-white overflow-hidden",
@@ -231,7 +231,7 @@ const OffCode = () => {
           </div>
           {/* CONTENT */}
           <div
-            onMouseDown={() => dispatch(focusWindow("safari"))}
+            onMouseDown={() => dispatch(focusWindow("offcode"))}
             className=" w-full h-full"
           >
             <OffCodeBody />
