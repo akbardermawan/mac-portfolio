@@ -128,7 +128,7 @@ const Cpns = () => {
   // =========================
   const handleDoubleClick = () => {
     if (!movedRef.current) {
-      window.open("https://akbarcpns.netlify.app/", "_blank");
+      window.open("https://loloscpns.netlify.app/", "_blank");
     }
   };
 
@@ -287,7 +287,7 @@ const Cpns = () => {
 
               <p>
                 <span className="font-semibold">URL:</span>{" "}
-                https://akbarcpns.netlify.app/
+                https://loloscpns.netlify.app/
               </p>
               <p>
                 <span className="font-semibold">technology:</span> React JS,
@@ -311,7 +311,7 @@ const Cpns = () => {
         className="w-20"
       >
         <div className="flex md:hidden flex-col items-center">
-          <a href="https://akbarcpns.netlify.app/" target="_blank">
+          <a href="https://loloscpns.netlify.app/" target="_blank">
             <img
               src="/images/dekstop/cpns-logo.png"
               alt="cpns.com"
